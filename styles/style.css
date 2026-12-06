@@ -255,7 +255,7 @@ ol {
 
 .more-button {
   inline-size: 100%;
-  flex-grow: 0;
+  flex-shrink: 0;
 }
 
 .button:hover {
