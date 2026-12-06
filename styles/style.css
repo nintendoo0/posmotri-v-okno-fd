@@ -240,22 +240,22 @@ ol {
   border: 1px solid #fff;
   color: #fff;
   font-family: inherit;
-  font-size: 18px;
+  font-size: inherit;
   font-weight: 700;
   line-height: 1;
-  text-transform: uppercase;
   background-color: transparent;
   cursor: pointer;
+  block-size: 34px;
 }
 
 .search-form__submit-button {
   inline-size: 194px;
-  block-size: 34px;
   align-self: flex-end;
 }
 
 .more-button {
   inline-size: 100%;
+  flex-grow: 0;
 }
 
 .button:hover {
